@@ -1,0 +1,9 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# 项目内部数据（不入库）
+.workbuddy/
